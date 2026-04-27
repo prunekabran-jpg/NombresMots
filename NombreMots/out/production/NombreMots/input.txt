@@ -1,0 +1,3 @@
+Bonjour à tous je me nomme rebecca étudiante en licence 3
+Voici un petit fichier de test.
+Il contient plusieurs lignes et plusieurs mots.
